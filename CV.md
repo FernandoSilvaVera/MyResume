@@ -1,310 +1,209 @@
 # Fernando Silva Vera
 
-- role: Senior Software Engineer
-- specialty: AI Agent Developer
-- photo: images/fernando-silva.jpg
-- description: Fernando Silva Vera, ingeniero de software sénior y AI Agent Developer en Madrid. Experiencia en SaaS, liderazgo técnico y desarrollo con agentes de IA. Creador de Codex Cloud.
-- pdf: Fernando-Silva-Vera-CV.pdf
+**Senior Software Engineer · AI Agent Developer**\
+Madrid, España · Trabajo en remoto
 
-Más de 10 años desarrollando software. Lidero un equipo técnico y construyo productos con IA.
+[Perfil](#perfil) · [Trayectoria](#trayectoria) · [Competencias](#competencias) · [Formación y acreditaciones](#formación-y-acreditaciones) · [Actividad pública](#actividad-pública)
 
-## Contact
+## Perfil
 
-### Madrid · Remoto
+### Especialización
 
-- icon: location
+Llevo más de diez años desarrollando software. Empecé integrando sistemas de transporte y después trabajé en aplicaciones para el sector de la automoción. Hoy lidero un equipo de desarrollo en Synapsale y construyo productos que incorporan agentes de IA.
 
-### fernandosilv4c@gmail.com
+En mis proyectos personales exploro cómo [coordinar agentes en navegadores aislados](#codex-cloud) y cómo [separar los permisos y datos de cada cliente](#agentes-para-empresas).
 
-- icon: email
-- url: mailto:fernandosilv4c@gmail.com
+### Contacto
 
-### +34 679 78 42 71
+[fernandosilv4c@gmail.com](mailto:fernandosilv4c@gmail.com) · [+34 679 78 42 71](tel:+34679784271) · [GitHub](https://github.com/FernandoSilvaVera) · [LinkedIn](https://www.linkedin.com/in/fernando-silva-6812bb176/)
 
-- icon: phone
-- url: tel:+34679784271
+### Idiomas
 
-### GitHub
+Mi idioma nativo es el español.
 
-- icon: github
-- url: https://github.com/FernandoSilvaVera
+## Trayectoria
 
-### LinkedIn
+### Experiencia profesional
 
-- icon: linkedin
-- url: https://www.linkedin.com/in/fernando-silva-6812bb176/
+#### Synapsale
 
-## Highlights
+**Technical Lead y Full Stack Developer** · Julio de 2025 – actualidad\
+Plataforma SaaS B2B de ventas con IA
 
-### Git Wrapped
+Lidero un equipo de tres desarrolladores. Diseñé la plataforma de ventas y automaticé el seguimiento comercial por correo electrónico, chat y LinkedIn. El producto reúne las conversaciones en una bandeja de entrada y permite coordinar el seguimiento entre canales.
 
-- icon: trophy
-- title: Top 0,5 %
-- detail: GitHub · 2026
-- url: https://git-wrapped.com/profiles/FernandoSilvaVera?theme=2
+Trabajo con Laravel, React y la API de OpenAI.
 
-### Acreditación
+#### Imaweb / Nextlane
 
-- icon: award
-- title: AI Native
-- detail: Shakers · 2026
-- url: https://es.linkedin.com/posts/fernando-silva-vera-6812bb176_fernando-silva-vera-es-ai-native-ai-builder-activity-7538887209865871360-I0-5
+**Full Stack Developer .NET / PHP** · Junio de 2018 – junio de 2025\
+Software para el sector de la automoción
 
-### ShakersWorks
+Desarrollé APIs y microservicios en .NET. También integré servicios externos en aplicaciones Laravel y automaticé los despliegues en Azure. El entorno de trabajo incluía PHP y SQL Server.
 
-- icon: bolt
-- title: 19+ proyectos
-- detail: Freelance
-- url: #freelance
+#### Accenture España
 
-### Agentes IA
+**Desarrollador .NET y Java** · Junio de 2015 – junio de 2018\
+Consultoría tecnológica para sistemas de transporte
 
-- icon: agent
-- title: Codex Cloud
-- url: #codex-cloud
+Integré sistemas de transporte. Trabajé con .NET, Java y APIs REST. Cuando surgían incidencias en producción, investigaba su origen y verificaba las correcciones junto con el equipo de soporte.
 
-## Skills
+### Experiencia freelance
 
-### IA aplicada
+He trabajado en al menos 19 proyectos a través de ShakersWorks. A continuación describo una selección de doce encargos.
 
-- tech: codex, openai, mcp, rag
+#### Tecnocasa · Aplicación interna
 
-### Desarrollo
+**Diciembre de 2025** · Sector inmobiliario
 
-- tech: csharp, dotnet, php, laravel, python, react, vue
+Rediseñé una herramienta interna de Tecnocasa que también se implantó en Italia.
 
-### Infraestructura
+#### RedTeam Technology · Junno Power
 
-- tech: docker, kubernetes, aws, azure, redis
+**2024** · Energía solar
 
-## Education
+Creé filtros para localizar fincas aptas para instalaciones fotovoltaicas. También automaticé la gestión de correos y trabajé en la importación de datos de la plataforma. Utilicé PHP y GitLab.
 
-- education: Técnico Superior en Desarrollo de Aplicaciones Multiplataforma
-- school: Santo Domingo Savio · 2014
+#### Yocus Soccer · Desarrollo full stack
 
-## Languages
+**2024** · Software deportivo
 
-- languages: Español nativo
+Desarrollé el backend en C# y maqueté las vistas de la aplicación con Vue.js y CSS. El entorno de trabajo incluía Linux.
 
-## Experience
+#### Kontrology · Análisis de campañas
 
-- title: Experiencia profesional
-- icon: experience
+**2024** · Analítica de marketing
 
-### Technical Lead y Full Stack Developer
+Desarrollé un proceso de extracción, transformación y carga de datos para analizar campañas y contactos comerciales en Power BI. El proyecto incluía Google Ads, APIs REST y Zapier.
 
-- company: Synapsale
-- logo: images/companies/synapsale.svg
-- sector: saas-b2b
-- dates: Jul 2025 – hoy
-- tech: laravel, react, openai
+#### Balinot Web Services · De Figma a Laravel Blade
 
-Lidero a tres desarrolladores. Diseñé una plataforma de ventas y automaticé el seguimiento por correo, chat y LinkedIn.
+**2024** · Desarrollo web
 
-### Full Stack Developer .NET / PHP
+Maqueté 17 páginas en HTML a partir de diseños de Figma. Entregué primero diez páginas y después otras siete. Integré las vistas en la aplicación PHP del cliente con Laravel Blade.
 
-- company: Imaweb / Nextlane
-- logo: images/companies/nextlane.svg
-- sector: automocion
-- dates: Jun 2018 – jun 2025
-- tech: dotnet, sql-server, azure
+#### VRANDED Haus · Catálogos conectados a Airtable
 
-Desarrollé APIs y microservicios en .NET. Integré servicios externos en Laravel y automaticé despliegues en Azure.
+**2024** · Integración de datos
 
-### Desarrollador .NET y Java
+Desarrollé un prototipo que reunía los catálogos de 15 sitios web en una base de datos conectada a Airtable. Trabajé con Python, PHP y JavaScript.
 
-- company: Accenture España
-- logo: images/companies/accenture.svg
-- sector: consultoria
-- dates: Jun 2015 – jun 2018
-- tech: dotnet, java, rest
+#### Galaicotec · Suscripciones con Stripe
 
-Integré sistemas de transporte, investigué incidencias en producción y validé las correcciones con soporte.
+**2024** · Pagos
 
-## Freelance
+Integré Stripe en la aplicación web y el CRM del cliente para gestionar cobros por suscripción. Trabajé con PHP, SQL y JavaScript.
 
-- title: Experiencia freelance
-- icon: freelance
+#### Estudio de Creaciones del Sur · Tienda de moda
 
-### Aplicación interna
+**2024** · Comercio electrónico
 
-- company: Tecnocasa
-- logo: images/companies/tecnocasa.svg
-- sector: inmobiliaria
-- dates: Dic 2025
+Personalicé una tienda de moda que ya estaba en funcionamiento y gestioné sus aplicaciones en Shopify.
 
-Rediseñé la herramienta de Tecnocasa que también se implantó en Italia.
+#### Cibernova Labs · Tienda en Shopify
 
-### Junno Power
+**Abril de 2024** · Comercio electrónico
 
-- company: RedTeam Technology
-- logo: images/companies/junno.svg
-- sector: solar
-- dates: 2024
-- tech: php, gitlab
+Completé el desarrollo de una tienda en Shopify con JavaScript y Tailwind CSS.
 
-Creé filtros para localizar fincas aptas para plantas solares y automaticé correos.
+#### Grupo ZAS · Impresión de pedidos
 
-### Desarrollo full stack
+**Marzo de 2024** · Alimentación
 
-- company: Yocus Soccer
-- logo: images/companies/yocus.svg
-- sector: deporte
-- dates: 2024
-- tech: csharp, vue, css, linux
+Maqueté en HTML la plantilla que utilizaba un complemento de WordPress y WooCommerce para imprimir los pedidos de una empresa de alimentación.
 
-Desarrollé el backend en C# y maqueté las vistas con Vue.js y CSS.
+#### CGD eLearning Center · Conversión de cursos y herramientas para Moodle
 
-### Integración de campañas en Power BI
+**2023** · Formación
 
-- company: Kontrology
-- initials: K
-- sector: analitica
-- dates: 2024
-- tech: power-bi, google-ads, rest, zapier
+Desarrollé un conversor de Word a HTML y SCORM para preparar material formativo. Incorporé lectura de texto, preguntas de tipo test y paginación. También desarrollé funciones de informes e importación de PDF mediante complementos de Moodle. Utilicé Python y PHP.
 
-Desarrollé un proceso ETL para analizar campañas y contactos comerciales.
+#### Aress · Desarrollo y soporte de CRM
 
-### De Figma a Laravel Blade
+**2023** · Gestión comercial
 
-- company: Balinot Web Services
-- logo: images/companies/balinot.png
-- sector: desarrollo-web
-- dates: 2024
-- tech: figma, html, blade, php
+Desarrollé un módulo para el CRM del cliente con PHP y CodeIgniter. Trabajé con Bootstrap y Tailwind CSS en la interfaz y mantuve las aplicaciones web del cliente.
 
-Maqueté 17 páginas a partir de diseños de Figma e integré las vistas en la aplicación del cliente.
+### Proyectos personales
 
-### Catálogos conectados a Airtable
+#### Codex Cloud
 
-- company: VRANDED Haus
-- logo: images/companies/vranded.svg
-- sector: integracion-datos
-- dates: 2024
-- tech: airtable, python, php, javascript
+**Abril de 2026 – actualidad** · Automatización con agentes de IA
 
-Creé un prototipo que unificó los catálogos de 15 webs en una base conectada a Airtable.
+Creé Codex Cloud para coordinar agentes de IA en paralelo. Con CodexMobileControl gestiono los agentes en navegadores aislados e integro Jira, Airtable y Redmine. El proyecto utiliza Go, Vue.js, MCP y Docker.
 
-### Suscripciones con Stripe
+#### Agentes para empresas
 
-- company: Galaicotec
-- logo: images/companies/galaicotec.png
-- sector: pagos
-- dates: 2024
-- tech: stripe, php, sql, javascript
+**Julio de 2025 – actualidad** · SaaS B2B
 
-Integré Stripe en la web y el CRM del cliente para gestionar los cobros por suscripción.
+Trabajo en una aplicación que mantiene separados los permisos y los datos de cada cliente. Utilizo MCP, OAuth y Laravel.
 
-### Personalización de una tienda Shopify
+#### Reservas y pagos
 
-- company: Estudio de Creaciones del Sur
-- logo: images/companies/sam-newman.jpg
-- sector: moda
-- dates: 2024
-- tech: shopify
+**Marzo de 2024 – enero de 2026** · Software para centros
 
-Adapté una tienda de moda en funcionamiento y gestioné sus aplicaciones.
+Desarrollé una aplicación para gestionar la disponibilidad, las reservas, los clientes y los cobros con ASP.NET Core, Vue.js y SQL.
 
-### Tienda en Shopify
+#### Trackime
 
-- company: Cibernova Labs
-- initials: CL
-- sector: ecommerce
-- dates: Abr 2024
-- tech: shopify, javascript, tailwind
+**Enero de 2018 – febrero de 2020** · Aplicación web
 
-Completé el desarrollo de la tienda con JavaScript y Tailwind CSS.
+Creé un catálogo de anime en PHP y Laravel para organizar las series pendientes y las terminadas.
 
-### Impresión de pedidos
+[Repositorio de Trackime](https://github.com/FernandoSilvaVera/Trackime)
 
-- company: Grupo ZAS
-- logo: images/companies/zas.svg
-- sector: alimentacion
-- dates: Mar 2024
-- tech: html, wordpress, woocommerce
+#### Snake-C
 
-Maqueté la plantilla de impresión de pedidos para un complemento de WooCommerce.
+**Diciembre de 2017** · Juego de terminal
 
-### Conversión de cursos y plugins de Moodle
+Programé el juego de la serpiente en C++ con ncurses e implementé la detección de colisiones.
 
-- company: CGD eLearning Center
-- logo: images/companies/cgd.png
-- sector: formacion
-- dates: 2023
-- tech: python, php, moodle, scorm
+[Repositorio de Snake-C](https://github.com/FernandoSilvaVera/Snake-C)
 
-Creé un conversor de Word a HTML y SCORM. Añadí informes e importación de PDF a Moodle.
+#### Tetris-C
 
-### Desarrollo y soporte de CRM
+**Diciembre de 2017** · Juego de terminal
 
-- company: Aress
-- logo: images/companies/aress.svg
-- sector: comercial
-- dates: 2023
-- tech: php, codeigniter, bootstrap, tailwind
+Desarrollé un juego de bloques en C++ con ncurses. Implementé la rotación de piezas y el borrado de líneas completas.
 
-Desarrollé un módulo para el CRM y mantuve las aplicaciones web del cliente.
+[Repositorio de Tetris-C](https://github.com/FernandoSilvaVera/Tetris-C)
 
-## Projects
+## Competencias
 
-- title: Experiencia personal
-- icon: projects
-- headingId: ia
+### IA aplicada y automatización
 
-### Codex Cloud
+Trabajo con Codex, la API de OpenAI, MCP y generación aumentada por recuperación (RAG). En [Synapsale](#synapsale) aplico la automatización al seguimiento comercial. En [Codex Cloud](#codex-cloud) me centro en la coordinación de agentes.
 
-- id: codex-cloud
-- sector: automatizacion
-- dates: Abr 2026 – hoy
-- tech: go, vue, mcp, docker
+### Desarrollo e integración de software
 
-Con CodexMobileControl gestiono agentes de IA en navegadores aislados e integro Jira, Airtable y Redmine.
+Trabajo con C#, .NET, PHP, Laravel y Python en el desarrollo de aplicaciones e integraciones. Para las interfaces utilizo React y Vue.js. En Imaweb / Nextlane combiné el desarrollo de microservicios con la integración de servicios externos.
 
-### Agentes para empresas
+### Infraestructura y despliegues
 
-- sector: saas-b2b
-- dates: Jul 2025 – hoy
-- tech: mcp, oauth, laravel
+Trabajo con Docker, Kubernetes, AWS, Azure y Redis. En el sector de la automoción automaticé despliegues en Azure.
 
-Permisos y datos aislados por cliente.
+## Formación y acreditaciones
 
-### Reservas y pagos
+### Formación académica
 
-- sector: saas-centros
-- dates: Mar 2024 – ene 2026
-- tech: aspnet, vue, sql
+Obtuve el título de **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma** en Santo Domingo Savio en 2014.
 
-Gestión de disponibilidad, clientes y cobros.
+### Acreditaciones profesionales
 
-### Trackime
+En 2026 obtuve la acreditación **AI Native** de Shakers.
 
-- sector: aplicacion-web
-- dates: Ene 2018 – feb 2020
-- tech: php, laravel
-- url: https://github.com/FernandoSilvaVera/Trackime
+[Publicación sobre la acreditación](https://es.linkedin.com/posts/fernando-silva-vera-6812bb176_fernando-silva-vera-es-ai-native-ai-builder-activity-7538887209865871360-I0-5)
 
-Catálogo de anime con listas de series pendientes y terminadas.
+## Actividad pública
 
-### Snake-C
+### Contribuciones en GitHub
 
-- sector: arcade
-- dates: Dic 2017
-- tech: cpp, ncurses
-- url: https://github.com/FernandoSilvaVera/Snake-C
+Entre el 21 de diciembre de 2025 y el 24 de diciembre de 2026, mi perfil registró **39.069 contribuciones**.
 
-Juego de la serpiente en terminal con detección de colisiones.
+[Consultar mi actividad en GitHub](https://github.com/FernandoSilvaVera)
 
-### Tetris-C
+### Reconocimientos
 
-- sector: puzle
-- dates: Dic 2017
-- tech: cpp, ncurses
-- url: https://github.com/FernandoSilvaVera/Tetris-C
+Git Wrapped me situó en el **0,5 % superior** en su edición de 2026.
 
-Juego de bloques en terminal con rotación de piezas y borrado de líneas.
-
-## Contributions
-
-```json
-{"start":"2025-12-21","counts":[23,10,26,19,24,7,15,0,1,7,6,2,3,0,0,33,7,35,17,9,6,6,4,22,22,26,12,3,3,3,7,26,45,13,13,4,29,6,11,15,6,18,6,6,4,48,13,10,13,10,3,20,20,39,4,11,11,10,20,15,18,18,35,18,36,42,27,1,4,10,26,25,30,21,22,11,27,61,22,18,8,12,14,9,63,12,3,9,32,6,26,11,17,14,25,20,13,20,12,5,30,7,38,103,46,23,27,27,34,58,35,66,53,64,85,27,29,19,51,57,37,51,31,46,56,76,103,45,82,51,59,91,76,69,64,189,175,131,214,171,169,178,126,142,193,80,178,126,162,163,239,110,141,77,77,297,246,93,268,15,40,54,28,146,45,80,100,60,90,130,72,201,87,90,33,84,47,64,42,87,55,12,166,200,41,84,185,101,62,35,90,106,112,76,45,28,73,7,1,0,1,0,0,19,39,12,29,27,26,39,36,12,0,32,27,29,40,79,54,30,48,66,102,17,51,37,22,18,11,45,21,47,148,234,187,111,183,109,111,93,34,22,38,19,116,154,82,12,110,175,85,57,250,159,142,133,97,265,538,205,142,177,72,75,183,359,281,226,27,8,35,56,83,10,34,84,31,26,18,141,167,58,120,142,167,209,114,103,77,35,128,40,21,127,212,117,147,177,198,230,154,125,96,135,252,158,258,373,184,358,160,170,123,56,226,142,144,43,14,119,232,400,449,481,378,319,421,552,452,557,698,306,577,752,303,391,369,316,288,227,563,242,304,402,147,447,252,161,60,152,166,400,377,100,193,268,488,246,225,469,178,68,36,210,140,199,369,321,141],"url":"https://github.com/FernandoSilvaVera","levels":"111111101111100111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111221222211212122211113212111121111111211111111112211211111111111101001111111110111111111111111111122212111111112111211221112421211232211111111111121112211111111212222211122232322112111112344333444434433332242332422122331224224211212331"}
-```
+[Perfil en Git Wrapped](https://git-wrapped.com/profiles/FernandoSilvaVera?theme=2)
