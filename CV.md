@@ -202,7 +202,7 @@ Utilizo Docker, Kubernetes, AWS y Azure. En Imaweb automaticé los despliegues e
 
 ### Formación académica
 
-De septiembre de 2012 a junio de 2014 estudié en Santo Domingo Savio, donde obtuve el título de **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma**.
+De septiembre de 2012 a junio de 2014 estudié en Santo Domingo Savio, donde obtuve el título de **Desarrollo de Aplicaciones Multiplataforma**.
 
 ### Acreditaciones profesionales
 
