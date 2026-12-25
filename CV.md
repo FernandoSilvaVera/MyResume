@@ -172,7 +172,7 @@ Desarrollé un juego de bloques en C++ con ncurses. Implementé la rotación de 
 
 ### Agentes de IA
 
-Trabajo con Codex y la API de OpenAI. En [Synapsale](#synapsale) automatizo el seguimiento comercial. En [Codex Cloud](#codex-cloud) coordino agentes en paralelo.
+Trabajo con Codex, Claude, Codex CLI y OpenCode. También uso la API de OpenAI. En [Synapsale](#synapsale) automatizo el seguimiento comercial. En [Codex Cloud](#codex-cloud) coordino agentes en paralelo.
 
 ### Orquestación
 
