@@ -7,6 +7,16 @@
 - Preserve confirmed facts, dates, natural technology names and relevant links. Keep external application settings, identifiers, icon keys and raw statistics out of the biography.
 - For feedback, report findings before edits. Never publish without authorization.
 
+## Fernando Silva Vera · human CV
+
+These preferences belong to Fernando alone. Ignore them when creating another person's biography. They guide selection, never supply facts or authorize publication. Check each claim and link against [CV.md](CV.md). Keep this guidance out of the biography and exports.
+
+- For the general Spanish CV, use two A4 pages. Keep the first page useful by itself. A shorter version for a specific application is a separate variant.
+- Lead with the full role, a brief summary, all three employers, then **Experiencia personal** with Codex Cloud and Resume. Follow with **Experiencia freelance** across the remaining space.
+- Keep the first sidebar highlights in order after contact. Show **Git Wrapped · 2026** with **Top 0,5 %** linked to the ranking, then **AI Native** with its accreditation link and **19+ proyectos** on ShakersWorks. Attribute the ranking to Git Wrapped. Leave the daily calendar out.
+- Keep this freelance selection in order for the general CV. Include Tecnocasa, VRANDED Haus, Galaicotec, Kontrology, RedTeam Technology, Yocus Soccer, Balinot Web Services, Cibernova Labs, CGD eLearning Center and Aress. The total covers more projects than this selection.
+- Lead the skills with AI agents, orchestration and languages. Keep backend, frontend, data and cloud visible across the two pages. Retain the qualification, school, study period and native language. Preserve the full history in CV.md.
+
 ## Delivery
 
 Branch from current `main` with `type/short-slug` or `type/issue-123-short-slug`. Use `type(scope): imperative summary` for commits and PR titles. Commit and push coherent checkpoints. Check the diff, Markdown links, privacy, facts and image references.
