@@ -15,6 +15,7 @@ These preferences belong to Fernando alone. Ignore them when creating another pe
 - Lead with the full role, a brief summary, all three employers, then **Experiencia personal** with Codex Cloud and Resume. Follow with **Experiencia freelance** across the remaining space.
 - Keep the first sidebar highlights in order after contact. Show **Git Wrapped · 2026** with **Top 0,5 %** linked to the ranking, then **AI Native** with its accreditation link and **19+ proyectos** on ShakersWorks. Attribute the ranking to Git Wrapped. Leave the daily calendar out.
 - Keep this freelance selection in order for the general CV. Include Tecnocasa, VRANDED Haus, Galaicotec, Kontrology, RedTeam Technology, Yocus Soccer, Balinot Web Services, Cibernova Labs, CGD eLearning Center and Aress. The total covers more projects than this selection.
+- Keep the portrait and all matching [company logos](README.md#sources). Keep full client names in the data. On narrow rows, the first word is the approved display form for RedTeam Technology, Balinot Web Services and CGD eLearning Center. Keep the logos when this happens. Use initials for Kontrology and Cibernova Labs.
 - Lead the skills with AI agents, orchestration and languages. Keep backend, frontend, data and cloud visible across the two pages. Retain the qualification, school, study period and native language. Preserve the full history in CV.md.
 
 ## Delivery
