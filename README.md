@@ -2,7 +2,7 @@
 
 [Read my CV](CV.md) · [Live site](https://cv.fernandosilvavera.com/) · [Resume engine](https://github.com/FernandoSilvaVera/Resume)
 
-This public repository is a working example of a single Markdown profile. Keep private notes and applications elsewhere.
+An agent manages this public profile through a single CV.md. Keep private notes and applications elsewhere.
 
 ```mermaid
 flowchart LR
@@ -36,6 +36,6 @@ For feedback only, ask the agent to use [cv-review](https://github.com/FernandoS
 
 Start with the [Resume prompts](https://github.com/FernandoSilvaVera/Resume#readme) and [blank template](https://github.com/FernandoSilvaVera/Resume/tree/master/profiles/template). This repository illustrates the [format](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/markdown.md) with a real public CV. Keep your own data in a separate folder.
 
-## Local checks
+## Agent checks
 
-With the two repositories side by side, set `RESUME_LOCAL_PATH=../MyResume` in Resume's ignored `.env`. Run `npm run cv:validate` and `npm run build` from Resume with Node 22. Check identity, section order and links. See [source selection](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/sources.md) and [release checks](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/deployment/README.md).
+With both repositories side by side, the agent sets `RESUME_LOCAL_PATH=../MyResume` in Resume's ignored `.env`. It runs `npm run cv:validate` and `npm run build` from Resume with Node 22 and checks identity, section order and links. See [source selection](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/sources.md) and [release checks](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/deployment/README.md).
