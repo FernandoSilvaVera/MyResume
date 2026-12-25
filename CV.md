@@ -11,7 +11,7 @@ Madrid, España · Trabajo en remoto
 
 Llevo más de diez años desarrollando software. Lidero un equipo en [Synapsale](#synapsale) y creo sistemas multiagente. Antes trabajé en automoción y transporte.
 
-En mis proyectos personales [coordino agentes en navegadores aislados](#codex-cloud) y [separo los permisos y datos de cada cliente](#agentes-para-empresas).
+Con [Codex Cloud](#codex-cloud) coordino agentes en navegadores aislados. Con [Resume](#resume) genero este CV a partir de mi biografía en Markdown.
 
 ### Contacto
 
@@ -132,17 +132,13 @@ Desarrollé un módulo para el CRM del cliente con PHP y CodeIgniter. Trabajé c
 
 Creé Codex Cloud para la orquestación de agentes de IA en paralelo. Con CodexMobileControl gestiono los agentes en navegadores aislados e integro Jira, Airtable y Redmine. Utilizo Go, Vue.js, MCP y Docker.
 
-#### Agentes para empresas
+#### Resume
 
-**Julio de 2025 – actualidad** · SaaS B2B
+**Diciembre de 2026 – actualidad** · Aplicación web
 
-Trabajo en una aplicación que mantiene separados los permisos y los datos de cada cliente. Utilizo MCP, OAuth y Laravel.
+Creé la versión actual de Resume para adaptar mi CV a cada puesto. Un agente lee mi biografía en Markdown y selecciona la experiencia relevante. Con Node.js genero la web y con Playwright y Python preparo los PDF en cinco diseños y cuatro colores. Definí Agent Skills para guiar la composición, la revisión y la publicación.
 
-#### Reservas y pagos
-
-**Marzo de 2024 – enero de 2026** · Software para centros
-
-Desarrollé una aplicación para gestionar la disponibilidad, las reservas, los clientes y los cobros con ASP.NET Core, Vue.js y SQL.
+[Repositorio de Resume](https://github.com/FernandoSilvaVera/Resume)
 
 #### Trackime
 
@@ -184,7 +180,7 @@ Desarrollo aplicaciones en C#, PHP y Python. Utilizo Go en Codex Cloud y trabaj�
 
 ### Backend y APIs
 
-En Imaweb desarrollé APIs y microservicios con .NET e integré servicios externos con Laravel. Para [reservas y pagos](#reservas-y-pagos) utilicé ASP.NET Core.
+En Imaweb desarrollé APIs y microservicios con .NET e integré servicios externos con Laravel. También he desarrollado aplicaciones con ASP.NET Core.
 
 ### Frontend
 
