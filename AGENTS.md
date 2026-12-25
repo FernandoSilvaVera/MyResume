@@ -2,6 +2,8 @@
 
 This is a public content repository. The [engine](https://github.com/FernandoSilvaVera/Resume) owns code, validation and design.
 
+Use the [engine's skills](https://github.com/FernandoSilvaVera/Resume/tree/master/.agents/skills) for profile edits, feedback and publication. Keep content decisions in the agent. Edit CV.md directly and use Resume for verification. Avoid local scripts or duplicate profile formats.
+
 1. Read [CV.md](CV.md) and its [format](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/markdown.md).
 2. Edit only confirmed public facts. Keep Spanish CV text, links, IDs, dates and the order of entries. Use English for project documentation and reviews.
 3. Use `## Experience` for jobs, `## Freelance` for client work and `## Projects` for personal projects. Keep one `###` per entry. Check catalog keys in Resume.

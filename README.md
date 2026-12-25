@@ -19,15 +19,23 @@ flowchart LR
 | [versions.html](versions.html) | Links to previously published editions |
 | [AGENTS.md](AGENTS.md) | Editing and review instructions |
 
-## Work locally
+## Update this CV
 
-Clone Resume and MyResume side by side. Use Node 22. In Resume, run the following commands, one at a time.
+Open this profile and Resume in the same agent workspace. Use a prompt like this one.
 
-```sh
-npm run cv:validate -- --profile ../MyResume
-npm run editor -- --profile ../MyResume
+```text
+Read both AGENTS.md files. Use Resume's cv-profile skill to update
+only [section] in this CV.md with [confirmed facts]. Preserve the
+Spanish text, dates, links and unrelated entries. Validate and show
+the local preview and diff. Keep the changes local for review.
 ```
 
-The editor updates the local working copy. Review the diff before pushing. For release builds, set `RESUME_LOCAL_PATH=../MyResume` in the engine's ignored `.env` and follow the [release guide](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/deployment/README.md).
+For feedback only, ask the agent to use [cv-review](https://github.com/FernandoSilvaVera/Resume/blob/master/.agents/skills/cv-review/SKILL.md) and leave the document unchanged.
 
-To start your own profile, copy the [fictional example](https://github.com/FernandoSilvaVera/Resume/blob/master/profiles/example/CV.md). Use your own identity, assets and contact details.
+## Create your own CV
+
+Start with the [Resume prompts](https://github.com/FernandoSilvaVera/Resume#readme) and [blank template](https://github.com/FernandoSilvaVera/Resume/tree/master/profiles/template). This repository illustrates the [format](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/markdown.md) with a real public CV. Keep your own data in a separate folder.
+
+## Local checks
+
+With the two repositories side by side, set `RESUME_LOCAL_PATH=../MyResume` in Resume's ignored `.env`. Run `npm run cv:validate` and `npm run build` from Resume with Node 22. Check identity, section order and links. See [source selection](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/sources.md) and [release checks](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/deployment/README.md).
