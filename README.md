@@ -15,8 +15,7 @@ flowchart LR
 | Path | Purpose |
 | --- | --- |
 | [CV.md](CV.md) | Profile, experience, projects, sidebar and activity |
-| [static](static/) | Public images, icons and existing downloads |
-| [versions.html](versions.html) | Links to previously published editions |
+| [images](images/) | Portrait, favicon and [company logos](images/companies/) |
 | [AGENTS.md](AGENTS.md) | Editing and review instructions |
 
 ## Update this CV
@@ -35,10 +34,6 @@ For feedback only, ask the agent to use [cv-review](https://github.com/FernandoS
 ## Create your own CV
 
 Start with the [Resume prompts](https://github.com/FernandoSilvaVera/Resume#readme) and ask the [creation skill](https://github.com/FernandoSilvaVera/Resume/blob/master/.agents/skills/cv-create/SKILL.md) for a blank profile. This repository illustrates the [format](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/markdown.md) with a real public CV. Keep your own data in a separate folder.
-
-## Editions
-
-[versions.html](versions.html) owns the Spanish labels. Resume replaces `{{primaryLink}}` with link attributes and versions each local PDF URL. Keep filenames free of cache keys. The primary link opens the CV until all downloads are ready.
 
 ## Agent checks
 

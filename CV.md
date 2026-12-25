@@ -2,7 +2,7 @@
 
 - role: Senior Software Engineer
 - specialty: AI Agent Developer
-- photo: assets/img/fernando-silva.jpg
+- photo: images/fernando-silva.jpg
 - description: Fernando Silva Vera, ingeniero de software sénior y AI Agent Developer en Madrid. Experiencia en SaaS, liderazgo técnico y desarrollo con agentes de IA. Creador de Codex Cloud.
 - pdf: Fernando-Silva-Vera-CV.pdf
 
@@ -94,7 +94,7 @@ Más de 10 años desarrollando software. Lidero un equipo técnico y construyo p
 ### Technical Lead y Full Stack Developer
 
 - company: Synapsale
-- logo: assets/img/synapsale.svg
+- logo: images/companies/synapsale.svg
 - sector: saas-b2b
 - dates: Jul 2025 – hoy
 - tech: laravel, react, openai
@@ -104,7 +104,7 @@ Lidero a tres desarrolladores. Diseñé una plataforma de ventas y automaticé e
 ### Full Stack Developer .NET / PHP
 
 - company: Imaweb / Nextlane
-- logo: assets/img/nextlane.svg
+- logo: images/companies/nextlane.svg
 - sector: automocion
 - dates: Jun 2018 – jun 2025
 - tech: dotnet, sql-server, azure
@@ -114,7 +114,7 @@ Desarrollé APIs y microservicios en .NET. Integré servicios externos en Larave
 ### Desarrollador .NET y Java
 
 - company: Accenture España
-- logo: assets/img/accenture.svg
+- logo: images/companies/accenture.svg
 - sector: consultoria
 - dates: Jun 2015 – jun 2018
 - tech: dotnet, java, rest
@@ -129,7 +129,7 @@ Integré sistemas de transporte, investigué incidencias en producción y valid�
 ### Aplicación interna
 
 - company: Tecnocasa
-- logo: assets/img/freelance/tecnocasa.svg
+- logo: images/companies/tecnocasa.svg
 - sector: inmobiliaria
 - dates: Dic 2025
 
@@ -138,7 +138,7 @@ Rediseñé la herramienta de Tecnocasa que también se implantó en Italia.
 ### Junno Power
 
 - company: RedTeam Technology
-- logo: assets/img/freelance/junno.svg
+- logo: images/companies/junno.svg
 - sector: solar
 - dates: 2024
 - tech: php, gitlab
@@ -148,7 +148,7 @@ Creé filtros para localizar fincas aptas para plantas solares y automaticé cor
 ### Desarrollo full stack
 
 - company: Yocus Soccer
-- logo: assets/img/freelance/yocus.svg
+- logo: images/companies/yocus.svg
 - sector: deporte
 - dates: 2024
 - tech: csharp, vue, css, linux
@@ -168,7 +168,7 @@ Desarrollé un proceso ETL para analizar campañas y contactos comerciales.
 ### De Figma a Laravel Blade
 
 - company: Balinot Web Services
-- logo: assets/img/freelance/balinot.png
+- logo: images/companies/balinot.png
 - sector: desarrollo-web
 - dates: 2024
 - tech: figma, html, blade, php
@@ -178,7 +178,7 @@ Maqueté 17 páginas a partir de diseños de Figma e integré las vistas en la a
 ### Catálogos conectados a Airtable
 
 - company: VRANDED Haus
-- logo: assets/img/freelance/vranded.svg
+- logo: images/companies/vranded.svg
 - sector: integracion-datos
 - dates: 2024
 - tech: airtable, python, php, javascript
@@ -188,7 +188,7 @@ Creé un prototipo que unificó los catálogos de 15 webs en una base conectada 
 ### Suscripciones con Stripe
 
 - company: Galaicotec
-- logo: assets/img/freelance/galaicotec.png
+- logo: images/companies/galaicotec.png
 - sector: pagos
 - dates: 2024
 - tech: stripe, php, sql, javascript
@@ -198,7 +198,7 @@ Integré Stripe en la web y el CRM del cliente para gestionar los cobros por sus
 ### Personalización de una tienda Shopify
 
 - company: Estudio de Creaciones del Sur
-- logo: assets/img/freelance/sam-newman.jpg
+- logo: images/companies/sam-newman.jpg
 - sector: moda
 - dates: 2024
 - tech: shopify
@@ -218,7 +218,7 @@ Completé el desarrollo de la tienda con JavaScript y Tailwind CSS.
 ### Impresión de pedidos
 
 - company: Grupo ZAS
-- logo: assets/img/freelance/zas.svg
+- logo: images/companies/zas.svg
 - sector: alimentacion
 - dates: Mar 2024
 - tech: html, wordpress, woocommerce
@@ -228,7 +228,7 @@ Maqueté la plantilla de impresión de pedidos para un complemento de WooCommerc
 ### Conversión de cursos y plugins de Moodle
 
 - company: CGD eLearning Center
-- logo: assets/img/freelance/cgd.png
+- logo: images/companies/cgd.png
 - sector: formacion
 - dates: 2023
 - tech: python, php, moodle, scorm
@@ -238,7 +238,7 @@ Creé un conversor de Word a HTML y SCORM. Añadí informes e importación de PD
 ### Desarrollo y soporte de CRM
 
 - company: Aress
-- logo: assets/img/freelance/aress.svg
+- logo: images/companies/aress.svg
 - sector: comercial
 - dates: 2023
 - tech: php, codeigniter, bootstrap, tailwind
