@@ -9,9 +9,9 @@ Madrid, España · Trabajo en remoto
 
 ### Especialización
 
-Llevo más de diez años desarrollando software. Empecé integrando sistemas de transporte y después trabajé en aplicaciones para el sector de la automoción. Hoy lidero un equipo de desarrollo en Synapsale y construyo productos que incorporan agentes de IA.
+Llevo más de diez años desarrollando software. Lidero un equipo en [Synapsale](#synapsale) y creo sistemas multiagente. Antes trabajé en automoción y transporte.
 
-En mis proyectos personales exploro cómo [coordinar agentes en navegadores aislados](#codex-cloud) y cómo [separar los permisos y datos de cada cliente](#agentes-para-empresas).
+En mis proyectos personales [coordino agentes en navegadores aislados](#codex-cloud) y [separo los permisos y datos de cada cliente](#agentes-para-empresas).
 
 ### Contacto
 
@@ -30,7 +30,7 @@ Mi idioma nativo es el español.
 **Technical Lead y Full Stack Developer** · Julio de 2025 – actualidad\
 Plataforma SaaS B2B de ventas con IA
 
-Lidero un equipo de tres desarrolladores. Diseñé la plataforma de ventas y automaticé el seguimiento comercial por correo electrónico, chat y LinkedIn. El producto reúne las conversaciones en una bandeja de entrada y permite coordinar el seguimiento entre canales.
+Lidero a tres desarrolladores. Diseñé la plataforma de ventas y automaticé el seguimiento multicanal por correo, chat y LinkedIn. Una bandeja de entrada reúne las conversaciones.
 
 Trabajo con Laravel, React y la API de OpenAI.
 
@@ -130,7 +130,7 @@ Desarrollé un módulo para el CRM del cliente con PHP y CodeIgniter. Trabajé c
 
 **Abril de 2026 – actualidad** · Automatización con agentes de IA
 
-Creé Codex Cloud para coordinar agentes de IA en paralelo. Con CodexMobileControl gestiono los agentes en navegadores aislados e integro Jira, Airtable y Redmine. El proyecto utiliza Go, Vue.js, MCP y Docker.
+Creé Codex Cloud para la orquestación de agentes de IA en paralelo. Con CodexMobileControl gestiono los agentes en navegadores aislados e integro Jira, Airtable y Redmine. Utilizo Go, Vue.js, MCP y Docker.
 
 #### Agentes para empresas
 
@@ -170,17 +170,33 @@ Desarrollé un juego de bloques en C++ con ncurses. Implementé la rotación de 
 
 ## Competencias
 
-### IA aplicada y automatización
+### Agentes de IA
 
-Trabajo con Codex, la API de OpenAI, MCP y generación aumentada por recuperación (RAG). En [Synapsale](#synapsale) aplico la automatización al seguimiento comercial. En [Codex Cloud](#codex-cloud) me centro en la coordinación de agentes.
+Trabajo con Codex y la API de OpenAI. En [Synapsale](#synapsale) automatizo el seguimiento comercial. En [Codex Cloud](#codex-cloud) coordino agentes en paralelo.
 
-### Desarrollo e integración de software
+### Orquestación
 
-Trabajo con C#, .NET, PHP, Laravel y Python en el desarrollo de aplicaciones e integraciones. Para las interfaces utilizo React y Vue.js. En Imaweb / Nextlane combiné el desarrollo de microservicios con la integración de servicios externos.
+Organizo el trabajo de los subagentes con instrucciones en `AGENTS.md` y tareas reutilizables en Agent Skills. Uso MCP para conectar herramientas y RAG para recuperar información relevante.
 
-### Infraestructura y despliegues
+### Lenguajes
 
-Trabajo con Docker, Kubernetes, AWS, Azure y Redis. En el sector de la automoción automaticé despliegues en Azure.
+Desarrollo aplicaciones en C#, PHP y Python. Utilizo Go en Codex Cloud y trabajé con Java en Accenture.
+
+### Backend y APIs
+
+En Imaweb desarrollé APIs y microservicios con .NET e integré servicios externos con Laravel. Para [reservas y pagos](#reservas-y-pagos) utilicé ASP.NET Core.
+
+### Frontend
+
+Trabajo con React en Synapsale y Vue.js en Codex Cloud. También he creado interfaces con JavaScript, HTML, CSS y Tailwind CSS.
+
+### Datos y caché
+
+Trabajo con SQL Server y Redis. En Kontrology desarrollé un proceso ETL para analizar campañas en Power BI.
+
+### Cloud
+
+Utilizo Docker, Kubernetes, AWS y Azure. En Imaweb automaticé los despliegues en Azure.
 
 ## Formación y acreditaciones
 
