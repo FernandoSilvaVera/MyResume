@@ -15,7 +15,7 @@ Con [Codex Cloud](#codex-cloud) coordino agentes en navegadores aislados. Con [R
 
 ### Contacto
 
-[fernandosilv4c@gmail.com](mailto:fernandosilv4c@gmail.com) · [+34 679 78 42 71](tel:+34679784271) · [GitHub](https://github.com/FernandoSilvaVera) · [LinkedIn](https://www.linkedin.com/in/fernando-silva-6812bb176/)
+[fernandosilv4c@gmail.com](mailto:fernandosilv4c@gmail.com) · [+34 679 78 42 71](tel:+34679784271) · [GitHub](https://github.com/FernandoSilvaVera) · [LinkedIn](https://www.linkedin.com/in/fernando-silva-6812bb176/) · [Web](https://cv.fernandosilvavera.com/)
 
 ### Idiomas
 
@@ -212,7 +212,7 @@ En 2026 obtuve la acreditación **AI Native** de Shakers.
 
 Entre el 21 de diciembre de 2025 y el 24 de diciembre de 2026, mi perfil registró **39.069 contribuciones**.
 
-[Consultar mi actividad en GitHub](https://github.com/FernandoSilvaVera)
+[Consultar mi actividad en GitHub](https://github.com/FernandoSilvaVera) · [Registro diario del periodo](https://github.com/FernandoSilvaVera/MyResume/blob/a9dad68d9efac8094dcd6627bad490e8eaeb6ee8/CV.md#contributions)
 
 ### Reconocimientos
 
