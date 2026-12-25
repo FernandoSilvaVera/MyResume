@@ -36,6 +36,10 @@ For feedback only, ask the agent to use [cv-review](https://github.com/FernandoS
 
 Start with the [Resume prompts](https://github.com/FernandoSilvaVera/Resume#readme) and ask the [creation skill](https://github.com/FernandoSilvaVera/Resume/blob/master/.agents/skills/cv-create/SKILL.md) for a blank profile. This repository illustrates the [format](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/markdown.md) with a real public CV. Keep your own data in a separate folder.
 
+## Editions
+
+[versions.html](versions.html) owns the Spanish labels. Resume replaces `{{primaryLink}}` with link attributes and versions each local PDF URL. Keep filenames free of cache keys. The primary link opens the CV until all downloads are ready.
+
 ## Agent checks
 
 For this public example, the agent verifies the MyResume checkout and its revision. With both repositories side by side, it sets `RESUME_LOCAL_PATH=../MyResume` in Resume's ignored `.env`. It runs `npm run cv:validate` and `npm run build` from Resume with Node 22 and checks identity, section order and links. See [source selection](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/architecture/sources.md) and [release checks](https://github.com/FernandoSilvaVera/Resume/blob/master/docs/deployment/README.md).

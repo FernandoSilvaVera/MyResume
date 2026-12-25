@@ -31,6 +31,7 @@
     article > p:not(.tag) { min-height: 48px; margin: 0 0 22px; color: var(--muted); line-height: 1.5; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .button { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 0 16px; border: 1px solid var(--brand); color: var(--brand); font-weight: 750; text-decoration: none; }
+    .primary[download] .view-label, .primary:not([download]) .download-label { display: none; }
     .button.primary { background: var(--brand); color: #fff; }
     .note { margin-top: 26px; padding: 18px 20px; border-left: 3px solid var(--brand); background: var(--soft); color: var(--muted); line-height: 1.5; }
     .note strong { color: var(--ink); }
@@ -55,7 +56,10 @@
         <h2>Senior Software Engineer · AI Agent Developer</h2>
         <p>Experiencia profesional, freelance y personal.</p>
         <div class="actions">
-          <a class="button primary" {{primaryDownload}}</a>
+          <a class="button primary" {{primaryLink}}>
+            <span class="download-label">Descargar CV en PDF</span>
+            <span class="view-label">Ver CV</span>
+          </a>
           <a class="button" href="../#projects">Ver experiencia personal</a>
           <a class="button" href="../comparar.html">Comparar diseños</a>
         </div>
@@ -66,8 +70,8 @@
         <h2>Senior PHP / Laravel</h2>
         <p>Laravel, SaaS B2B, arquitectura hexagonal, multitenancy, testing, CI/CD y liderazgo técnico.</p>
         <div class="actions">
-          <a class="button primary" href="Fernando-Silva-Vera-Senior-Laravel.pdf?v=20261224-7" download>Visual</a>
-          <a class="button" href="Fernando-Silva-Vera-Senior-Laravel-ATS.pdf?v=20260722-audit" download>ATS</a>
+          <a class="button primary" href="Fernando-Silva-Vera-Senior-Laravel.pdf" download>Visual</a>
+          <a class="button" href="Fernando-Silva-Vera-Senior-Laravel-ATS.pdf" download>ATS</a>
         </div>
       </article>
 
@@ -76,8 +80,8 @@
         <h2>Senior .NET Backend</h2>
         <p>C#, ASP.NET Core, APIs, microservicios, Azure, arquitectura limpia, testing y entrega continua.</p>
         <div class="actions">
-          <a class="button primary" href="Fernando-Silva-Vera-Senior-DotNet.pdf?v=20261224-7" download>Visual</a>
-          <a class="button" href="Fernando-Silva-Vera-Senior-DotNet-ATS.pdf?v=20260722-audit" download>ATS</a>
+          <a class="button primary" href="Fernando-Silva-Vera-Senior-DotNet.pdf" download>Visual</a>
+          <a class="button" href="Fernando-Silva-Vera-Senior-DotNet-ATS.pdf" download>ATS</a>
         </div>
       </article>
     </section>
