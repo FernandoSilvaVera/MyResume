@@ -270,7 +270,7 @@ En 2026 obtuve la acreditación **AI Native** de Shakers.
 
 Entre el 21 de diciembre de 2025 y el 24 de diciembre de 2026, mi perfil registró **39.069 contribuciones**.
 
-[Consultar mi actividad en GitHub](https://github.com/FernandoSilvaVera) · [Registro diario del periodo](https://github.com/FernandoSilvaVera/MyResume/blob/a9dad68d9efac8094dcd6627bad490e8eaeb6ee8/CV.md#contributions)
+[Actividad en GitHub de 2025](https://github.com/FernandoSilvaVera?tab=overview&from=2025-01-01&to=2025-12-31) · [Actividad en GitHub de 2026](https://github.com/FernandoSilvaVera?tab=overview&from=2026-01-01&to=2026-12-31)
 
 ### Reconocimientos
 
