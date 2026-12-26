@@ -68,7 +68,7 @@ Con CodexMobileControl gestiono navegadores aislados. Organicé las pestañas de
 
 Creé la versión actual de Resume para adaptar mi CV a cada puesto sin mantener varias copias de mi historial profesional. Separé la biografía y las imágenes de las plantillas y las reglas de presentación. Un agente lee el Markdown, selecciona las experiencias relevantes y redacta el CV para el puesto.
 
-Definí ocho Agent Skills que cubren la preparación de la biografía, la composición del CV, la revisión y la publicación. La aplicación genera una web de solo lectura con Node.js y prepara los PDF con Playwright y Python. Los cinco diseños y las cuatro paletas de color permiten generar 20 variantes del mismo CV.
+Definí diez Agent Skills para crear y sincronizar la biografía, adaptar el CV a cada puesto, revisarlo y publicarlo. La aplicación genera una web de solo lectura con Node.js y prepara los PDF con Playwright y Python. Los cinco diseños y las cuatro paletas de color permiten generar 20 variantes del mismo CV.
 
 Las pruebas comprueban que se conserva el orden de las experiencias, que los enlaces funcionan y que los PDF en A4 no contienen páginas en blanco.
 
